@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Karthikeyan</h1>
-<h3 align="center">Full-stack Developer · Ruby on Rails + React / TypeScript</h3>
+<h3 align="center">Full-stack/Product Engineer · Ruby on Rails + React / TypeScript</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+web+developer;Ruby+on+Rails+%2B+React;Turning+ideas+into+working+products;Open+to+new+opportunities" alt="Typing SVG" />
