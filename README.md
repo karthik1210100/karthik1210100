@@ -2,7 +2,7 @@
 <h3 align="center">Full-stack/Product Engineer · Ruby on Rails + React / TypeScript</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Product+Engineer;Ruby+on+Rails+%2B+React+%2B+Typescript+%2B+Bun;Turning+ideas+into+working+products;Open+to+new+opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Product+Engineer;Ruby+on+Rails+%2B+React+%2B+Typescript+%2B+Bun;Spec-driven+%C2%B7+test-first+%C2%B7+AI-augmented;Turning+ideas+into+working+products;Open+to+new+opportunities" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 - 💼 **Open to full-stack / web developer roles** — Rails · React · TypeScript
 - 🔭 I build full-stack web applications with **Ruby on Rails** and **React + TypeScript**
-- 🌱 Currently going deeper on scalable backend architecture, clean API design, and payments
+- 🌱 Currently building agent skills and CI gates for spec-driven, test-first work with AI coding agents
 - 💬 Ask me about **Rails**, **React**, **JavaScript / TypeScript**, or **PostgreSQL**
 - ⚡ I enjoy taking an idea all the way to a shipped, working product
 - 📍 Based in Coimbatore, India
@@ -30,8 +30,10 @@
 - 🧰 **Shipped DevToolbox** — 12 offline-first developer tools, zero dependencies, installable PWA · [live](https://karthik1210100.github.io/dev-toolbox/)
 - ⚛️ **Built portfolio_2026** — React 19 + TypeScript (strict), Vitest-tested, ~77 KB gzip, accessible · [live](https://karthik1210100.github.io/portfolio_2026/)
 - 🎬 **Built Movie Review** — a full Rails app: Devise, CanCanCan, Active Storage, RSpec + CI
+- 📐 **Built diagram-conformance-gates** — a CI gate that fails a pull request when code drifts from its architecture diagrams, packaged as a Claude Code skill
+- 🧪 **Built web-app-engineering** — an agent skill that builds Bun + React apps test-first, with a threat model and measured performance
 - 🤖 **Published agent-skills** — portable AI coding-agent playbooks (`SKILL.md`)
-- ✅ **Every public project ships with a green CI pipeline**
+- ✅ **Every public project with code runs CI, and every pipeline is green**
 
 ---
 
@@ -61,21 +63,23 @@
 | **[StyleSneak](https://style-trends.netlify.app)** — footwear e-commerce store | React · Cart · Wishlist · Checkout | [Open ↗](https://style-trends.netlify.app) | — |
 | **[Taxi App](https://github.com/karthik1210100/taxi_app)** — responsive cab-company site with a live map | React · Leaflet · Bootstrap | [Open ↗](https://karthik1210100.github.io/taxi_app/) | [![CI](https://github.com/karthik1210100/taxi_app/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/taxi_app/actions/workflows/ci.yml) |
 
-> 🧩 **Open source:** [**agent-skills**](https://github.com/karthik1210100/agent-skills) — installable AI coding-agent skills for full-stack work (Rails API + React/TypeScript), in the portable `SKILL.md` format · `npx skills add https://github.com/karthik1210100/agent-skills`
+---
+
+### 🧩 Open source: agent skills
+
+Skills in the portable `SKILL.md` format, for Claude Code and other coding agents.
+
+| Skill | What it does | Build |
+|---|---|---|
+| **[diagram-conformance-gates](https://github.com/karthik1210100/diagram-conformance-gates)** | Turns architecture diagrams (Mermaid, C4, PlantUML) into contracts: CI fails a pull request when the code drifts from them | [![CI](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml) |
+| **[web-app-engineering](https://github.com/karthik1210100/web-app-engineering)** | Builds Bun + React apps like a senior engineer: scenario matrix, OWASP threat model, test-first slices, measured performance | [![CI](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml) |
+| **[agent-skills](https://github.com/karthik1210100/agent-skills)** | Rails API + React/TypeScript playbooks for full-stack work | — |
+
+Install any of them with `npx skills add https://github.com/karthik1210100/<repo>`.
 
 ---
 
 ### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karthik1210100&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="Karthikeyan's GitHub stats" height="170" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthik1210100&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=karthik1210100&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karthik1210100/karthik1210100/output/github-snake-dark.svg" />
