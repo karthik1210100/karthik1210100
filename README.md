@@ -30,6 +30,7 @@
 - 🧰 **Shipped DevToolbox** — 12 offline-first developer tools, zero dependencies, installable PWA · [live](https://karthik1210100.github.io/dev-toolbox/)
 - ⚛️ **Built portfolio_2026** — React 19 + TypeScript (strict), Vitest-tested, ~77 KB gzip, accessible · [live](https://karthik1210100.github.io/portfolio_2026/)
 - 🎬 **Built Movie Review** — a full Rails app: Devise, CanCanCan, Active Storage, RSpec + CI
+- 💼 **Built job-search-skill** — an agent skill and tracker agent for the whole job search: ATS-safe resumes, fit scoring, and tailoring that blocks invented claims
 - 📐 **Built diagram-conformance-gates** — a CI gate that fails a pull request when code drifts from its architecture diagrams, packaged as a Claude Code skill
 - 🧪 **Built web-app-engineering** — an agent skill that builds Bun + React apps test-first, with a threat model and measured performance
 - 🤖 **Published agent-skills** — portable AI coding-agent playbooks (`SKILL.md`)
@@ -71,6 +72,7 @@ Skills in the portable `SKILL.md` format, for Claude Code and other coding agent
 
 | Skill | What it does | Build |
 |---|---|---|
+| **[job-search-skill](https://github.com/karthik1210100/job-search-skill)** | Runs a job search end to end: ATS-safe resumes, jobs from public ATS boards with fit scores, tailoring checked against your real experience, and an application-tracker agent | [![CI](https://github.com/karthik1210100/job-search-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/job-search-skill/actions/workflows/ci.yml) |
 | **[diagram-conformance-gates](https://github.com/karthik1210100/diagram-conformance-gates)** | Turns architecture diagrams (Mermaid, C4, PlantUML) into contracts: CI fails a pull request when the code drifts from them | [![CI](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml) |
 | **[web-app-engineering](https://github.com/karthik1210100/web-app-engineering)** | Builds Bun + React apps like a senior engineer: scenario matrix, OWASP threat model, test-first slices, measured performance | [![CI](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml) |
 | **[agent-skills](https://github.com/karthik1210100/agent-skills)** | Rails API + React/TypeScript playbooks for full-stack work | — |
