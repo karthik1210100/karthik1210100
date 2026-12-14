@@ -65,6 +65,19 @@
 
 ---
 
+### 🧪 AI engineering, measured
+
+Four builds from public AI-engineering briefs, made with coding agents. Each one sets its pass marks before the test, publishes the ones it failed, and has a live demo.
+
+| Project | The question it tests | Result | Live demo |
+|---|---|---|---|
+| **[Claims Desk Agents](https://github.com/karthik1210100/claims-desk-agents)** | Are four agents with a cost ceiling and a human approver worth it over one prompt? · TypeScript · Postgres · OpenTelemetry | 90 of 90 claims right, but one prompt got 89 of 90 for less. Not worth it | [Open ↗](https://karthik1210100.github.io/claims-desk-agents/) |
+| **[Support Answer Cache](https://github.com/karthik1210100/support-answer-cache)** | Can an AI support assistant reuse answers without leaking one customer's data to another? · TypeScript · Redis | Bill $249 → $207 a month; 1.2% of reused answers wrong, over its 1% mark | [Open ↗](https://karthik1210100.github.io/support-answer-cache/) |
+| **[Receipt Extraction LoRA](https://github.com/karthik1210100/receipt-extraction-lora)** | Does a small LoRA-tuned model beat a prompted Claude at reading receipts into JSON? · Python · PyTorch · PEFT | Line items 84.2% against Sonnet's 91.9%. The prompt ships | [Open ↗](https://karthik1210100.github.io/receipt-extraction-lora/) |
+| **[Field Manual RAG](https://github.com/karthik1210100/field-manual-rag)** | Does multimodal RAG over page images beat captioning the pictures first? · TypeScript · ColModernVBERT · Whisper | Captions won on chart questions, 12 to 9; 3 of 5 pass marks failed | [Open ↗](https://karthik1210100.github.io/field-manual-rag/) |
+
+---
+
 ### 🧩 Open source: agent skills
 
 Skills in the portable `SKILL.md` format, for Claude Code and other coding agents.
