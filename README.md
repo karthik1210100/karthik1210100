@@ -67,10 +67,11 @@
 
 ### 🧪 AI engineering, measured
 
-Four builds from public AI-engineering briefs, made with coding agents. Each one sets its pass marks before the test, publishes the ones it failed, and has a live demo.
+Five builds from public AI-engineering briefs, made with coding agents. Each one is measured against a simpler alternative, publishes what failed, and has a live demo.
 
 | Project | The question it tests | Result | Live demo |
 |---|---|---|---|
+| **[Resume Injection Guard](https://github.com/karthik1210100/resume-injection-guard)** | Can an AI resume screener stay safe when the resume itself is the attack? · TypeScript · PDF.js · Zod | Hidden fake experience fooled Claude Haiku in 21 of 24 tries with no guard, none with it; faint grey print still got through | [Open ↗](https://karthik1210100.github.io/resume-injection-guard/) |
 | **[Claims Desk Agents](https://github.com/karthik1210100/claims-desk-agents)** | Are four agents with a cost ceiling and a human approver worth it over one prompt? · TypeScript · Postgres · OpenTelemetry | 90 of 90 claims right, but one prompt got 89 of 90 for less. Not worth it | [Open ↗](https://karthik1210100.github.io/claims-desk-agents/) |
 | **[Support Answer Cache](https://github.com/karthik1210100/support-answer-cache)** | Can an AI support assistant reuse answers without leaking one customer's data to another? · TypeScript · Redis | Bill $249 → $207 a month; 1.2% of reused answers wrong, over its 1% mark | [Open ↗](https://karthik1210100.github.io/support-answer-cache/) |
 | **[Receipt Extraction LoRA](https://github.com/karthik1210100/receipt-extraction-lora)** | Does a small LoRA-tuned model beat a prompted Claude at reading receipts into JSON? · Python · PyTorch · PEFT | Line items 84.2% against Sonnet's 91.9%. The prompt ships | [Open ↗](https://karthik1210100.github.io/receipt-extraction-lora/) |
