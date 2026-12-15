@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Karthikeyan</h1>
-<h3 align="center">Full-stack/Product Engineer · Ruby on Rails + React / TypeScript</h3>
+<h3 align="center">Ruby on Rails / Full-Stack Engineer · React · TypeScript · LLM applications</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Product+Engineer;Ruby+on+Rails+%2B+React+%2B+Typescript+%2B+Bun;Spec-driven+%C2%B7+test-first+%C2%B7+AI-augmented;Turning+ideas+into+working+products;Open+to+new+opportunities" alt="Typing SVG" />
@@ -16,16 +16,16 @@
 
 - 💼 **Open to full-stack / web developer roles** — Rails · React · TypeScript
 - 🔭 I build full-stack web applications with **Ruby on Rails** and **React + TypeScript**
-- 🌱 Currently building agent skills and CI gates for spec-driven, test-first work with AI coding agents
+- 🌱 Building and measuring LLM apps in the open: agents, RAG, caching, prompt-injection defence, LoRA fine-tuning
 - 💬 Ask me about **Rails**, **React**, **JavaScript / TypeScript**, or **PostgreSQL**
 - ⚡ I enjoy taking an idea all the way to a shipped, working product
-- 📍 Based in Coimbatore, India
+- 📍 India · open to relocation or remote
 
 ---
 
 ### 🏆 Highlights
 
-- 🚀 **Full-stack engineer, ~3.5 yrs** — Ruby on Rails + React / TypeScript
+- 🚀 **Full-stack engineer, 3+ yrs** — Ruby on Rails + React / TypeScript
 - 🧾 **Building DezinersKnot @ Lingaasys** — a milestone-escrow design marketplace (Rails 6.1 API + React / TS): payments, contracts, chat, notifications
 - 🧰 **Shipped DevToolbox** — 12 offline-first developer tools, zero dependencies, installable PWA · [live](https://karthik1210100.github.io/dev-toolbox/)
 - ⚛️ **Built portfolio_2026** — React 19 + TypeScript (strict), Vitest-tested, ~77 KB gzip, accessible · [live](https://karthik1210100.github.io/portfolio_2026/)
@@ -50,6 +50,9 @@
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 ---
 
@@ -59,6 +62,7 @@
 |---|---|---|---|
 | **[DevToolbox](https://github.com/karthik1210100/dev-toolbox)** — offline-first developer utilities (JSON, JWT, hash, cron & more) | Vanilla JS · PWA · Web Crypto | [Open ↗](https://karthik1210100.github.io/dev-toolbox/) | [![CI](https://github.com/karthik1210100/dev-toolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/dev-toolbox/actions/workflows/ci.yml) |
 | **[Movie Review](https://github.com/karthik1210100/movie_review)** — ratings, reviews & threaded comments | Ruby on Rails · RSpec · Devise · CanCanCan | — | [![Rails CI](https://github.com/karthik1210100/movie_review/actions/workflows/rubyonrails.yml/badge.svg)](https://github.com/karthik1210100/movie_review/actions/workflows/rubyonrails.yml) |
+| **[resume_prepare](https://github.com/karthik1210100/resume_prepare)** — resume as code: one JSON file to ATS-checked PDF, Word and text; a template anyone can copy | Node.js · Playwright · Claude API | — | [![Resume](https://github.com/karthik1210100/resume_prepare/actions/workflows/resume.yml/badge.svg)](https://github.com/karthik1210100/resume_prepare/actions/workflows/resume.yml) |
 | **[Portfolio](https://github.com/karthik1210100/portfolio_2026)** — personal site, spec-first & test-backed | React · TypeScript · Vite · Tailwind | [Open ↗](https://karthik1210100.github.io/portfolio_2026/) | [![CI](https://github.com/karthik1210100/portfolio_2026/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/portfolio_2026/actions/workflows/ci.yml) |
 | **[StyleSneak](https://style-trends.netlify.app)** — footwear e-commerce store | React · Cart · Wishlist · Checkout | [Open ↗](https://style-trends.netlify.app) | — |
 | **[Taxi App](https://github.com/karthik1210100/taxi_app)** — responsive cab-company site with a live map | React · Leaflet · Bootstrap | [Open ↗](https://karthik1210100.github.io/taxi_app/) | [![CI](https://github.com/karthik1210100/taxi_app/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/taxi_app/actions/workflows/ci.yml) |
@@ -88,6 +92,8 @@ Skills in the portable `SKILL.md` format, for Claude Code and other coding agent
 | **[diagram-conformance-gates](https://github.com/karthik1210100/diagram-conformance-gates)** | Turns architecture diagrams (Mermaid, C4, PlantUML) into contracts: CI fails a pull request when the code drifts from them | [![CI](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/diagram-conformance-gates/actions/workflows/ci.yml) |
 | **[web-app-engineering](https://github.com/karthik1210100/web-app-engineering)** | Builds Bun + React apps like a senior engineer: scenario matrix, OWASP threat model, test-first slices, measured performance | [![CI](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/web-app-engineering/actions/workflows/ci.yml) |
 | **[agent-skills](https://github.com/karthik1210100/agent-skills)** | Rails API + React/TypeScript playbooks for full-stack work | — |
+| **[ship-loop](https://github.com/karthik1210100/ship-loop)** | Twelve one-job skills that take a web app from idea to production: spec, plan, tests, build, review, QA, deploy gates, ship, incident RCA | [![CI](https://github.com/karthik1210100/ship-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/ship-loop/actions/workflows/ci.yml) |
+| **[job-search-skill](https://github.com/karthik1210100/job-search-skill)** | The whole job search: ATS-friendly resumes, fit scoring, evidence-backed tailoring, an application tracker, interview prep | [![CI](https://github.com/karthik1210100/job-search-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/karthik1210100/job-search-skill/actions/workflows/ci.yml) |
 
 Install any of them with `npx skills add https://github.com/karthik1210100/<repo>`.
 
@@ -106,5 +112,4 @@ Install any of them with `npx skills add https://github.com/karthik1210100/<repo
 ### 🤝 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-webdev/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kkarthik1542734@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://karthik1210100.github.io/portfolio_2026/)
