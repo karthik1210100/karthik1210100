@@ -10,6 +10,14 @@
   <a href="https://www.linkedin.com/in/karthik-webdev/"><img src="https://img.shields.io/badge/-Open%20to%20Work-brightgreen?style=flat&logo=briefcase&logoColor=white" alt="open to work" /></a>
 </p>
 
+<p align="center">
+  <b>Open to Ruby on Rails / full-stack roles</b> · full-time or contract · can join immediately<br />
+  Bengaluru · Chennai · Hyderabad, or remote<br /><br />
+  <a href="https://karthik1210100.github.io/portfolio_2026/Karthikeyan-Subramanian-Resume.pdf"><b>📄 Résumé (PDF)</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/karthik-webdev/"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://karthik1210100.github.io/portfolio_2026/"><b>🌐 Portfolio</b></a>
+</p>
+
 ---
 
 ### 👨‍💻 About me
