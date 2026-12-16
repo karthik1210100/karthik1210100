@@ -27,7 +27,7 @@ I have 3+ years of experience building web applications. At Lingaasys, I build f
 
 I use coding agents to build experiments, compare them with a simpler approach and publish the failures alongside the results.
 
-- **[Claims Desk](https://github.com/karthik1210100/claims-desk-agents) · [Demo](https://karthik1210100.github.io/claims-desk-agents/)** — Four agents handled 90 of 90 test claims correctly. A single prompt got 89 right at lower cost. For this test, I would choose the single prompt.
-- **[Résumé Injection Guard](https://github.com/karthik1210100/resume-injection-guard) · [Demo](https://karthik1210100.github.io/resume-injection-guard/)** — Hidden text fooled the unguarded screener in 21 of 24 trials. The guard stopped all 24 attempts in that test, but faint grey text still got through in a separate case.
+- **[Claims Desk](https://github.com/karthik1210100/claims-desk-agents) · [Demo](https://karthik1210100.github.io/claims-desk-agents/)** — I ran the same 30 claims three times each. Four agents got 90 of 90 decisions right at $0.0022 per claim. One prompt got 89 right at $0.0016. For this workload, I would use one prompt.
+- **[Résumé Injection Guard](https://github.com/karthik1210100/resume-injection-guard) · [Demo](https://karthik1210100.github.io/resume-injection-guard/)** — Hidden text fooled the unguarded screener in 21 of 24 trials. The guard stopped all 24 attempts in that test. Two of 30 adaptive attempts still succeeded.
 
 More experiments with [answer caching](https://github.com/karthik1210100/support-answer-cache), [multimodal retrieval](https://github.com/karthik1210100/field-manual-rag) and [receipt extraction](https://github.com/karthik1210100/receipt-extraction-lora).
