@@ -23,6 +23,11 @@ I have 3+ years of experience building web applications. At Lingaasys, I build f
 | [Portfolio](https://github.com/karthik1210100/portfolio_2026) · [Live site](https://karthik1210100.github.io/portfolio_2026/) | A React 19 site with a single typed content model, strict TypeScript and Vitest tests. |
 | [Architecture checks](https://github.com/karthik1210100/diagram-conformance-gates) | A CI check that flags pull requests when the code diverges from the architecture diagrams. |
 
+## Recent projects
+
+- **[Spec Compass](https://github.com/karthik1210100/spec-compass) · [Demo](https://karthik1210100.github.io/spec-compass/)**: Ask questions about Markdown requirements and trace each answer to its source passage. The hosted demo runs retrieval in the browser. Playwright tests run in CI.
+- **[Agent Stream Kit](https://github.com/karthik1210100/agent-stream-kit)**: Two TypeScript-ready packages with no runtime dependencies. One decodes streaming server events and the other caps the number of tool calls an AI agent can make.
+
 ## When is an AI feature worth shipping?
 
 I use coding agents to build experiments, compare them with a simpler approach and publish the failures alongside the results.
