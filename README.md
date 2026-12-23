@@ -18,7 +18,7 @@ I have 3+ years of experience building web applications. At Lingaasys, I build f
 
 | Project | What to look for |
 | --- | --- |
-| [Movie Review](https://github.com/karthik1210100/movie_review) | A Rails app with ratings and threaded comments. Devise handles sign-in, CanCanCan controls permissions and RSpec tests run in CI. |
+| [Movie Review](https://github.com/karthik1210100/movie_review) | A Rails app with ratings and review comments. Devise handles sign-in, CanCanCan controls permissions and RSpec tests run in CI. |
 | [Developer Toolbox](https://github.com/karthik1210100/dev-toolbox) · [Try it](https://karthik1210100.github.io/dev-toolbox/) | Twelve offline tools in an installable web app. I used browser APIs for tasks like hashing without adding dependencies. |
 | [Portfolio](https://github.com/karthik1210100/portfolio_2026) · [Live site](https://karthik1210100.github.io/portfolio_2026/) | A React 19 site with a single typed content model, strict TypeScript and Vitest tests. |
 | [Architecture checks](https://github.com/karthik1210100/diagram-conformance-gates) | A CI check that flags pull requests when the code diverges from the architecture diagrams. |
